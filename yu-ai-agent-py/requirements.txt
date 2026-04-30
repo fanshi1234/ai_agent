@@ -1,0 +1,56 @@
+# Yu-AI-Agent Python 依赖
+
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# HTTP 请求
+httpx==0.26.0
+requests==2.31.0
+
+# MCP 服务
+mcp==1.0.0
+
+# AI 相关
+langchain==0.1.0
+langchain-community==0.0.10
+
+# 阿里云 DashScope（通义千问）
+dashscope==1.14.0
+
+# PDF 生成（可选）
+reportlab==4.0.8
+
+# 向量数据库（可选）
+# pgvector==0.2.4
+# sqlalchemy==2.0.23
+
+# 数据库相关
+sqlalchemy==2.0.23
+PyMySQL==1.1.0
+cryptography==41.0.7
+
+# JWT 认证
+pyjwt[crypto]==2.8.0
+
+# 工具库
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# 日志
+loguru==0.7.2
+
+# 异步支持
+aiohttp==3.9.1
+
+# 测试
+pytest==7.4.3
+pytest-asyncio==0.23.2
+
+# 代码质量
+black==23.12.1
+flake8==7.0.0
+isort==5.13.2
